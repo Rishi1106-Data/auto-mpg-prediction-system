@@ -1,6 +1,6 @@
 # 🚗 Automobile Fuel Efficiency (MPG) Prediction
 
-**Authors:** Ritam Rabha (2025DSS1021), Rishiraj Karn (2025DSS1020)  
+**Authors:** Ritam Rabha (2025DSS1021) and Rishiraj Karn (2025DSS1020)  
 **Submitted to:** Prof. Jayram Vallaru  
 **Institute:** Indian Institute of Technology, Ropar
 
